@@ -1,0 +1,8 @@
+## Interface: 20505
+## Title: BetterBags - Outfitter
+## Notes: Groups bag items by Outfitter outfit in BetterBags
+## Author: stphn
+## Version: 1.0.0
+## OptionalDeps: BetterBags, Outfitter
+
+BetterBags_Outfitter.lua
